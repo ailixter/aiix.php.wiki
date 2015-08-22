@@ -60,4 +60,4 @@ $form[3]     = AIIXForm::choose(3);
 $newForm     = AIIXForm::choose(new NewForm());
 ```
 
-[more: attrs](AIIXForm::attrs)
+[more: attrs](AIIXForm::attrs())
