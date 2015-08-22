@@ -1,0 +1,46 @@
+INI Example
+```
+[firstname]
+-control = text
+-label   = "First Name"
+class    = userdata
+style    = font-size:82%
+
+[text1]
+-control = text
+-label[-text] = "Text 1"
+-label[class] = redtext
+-class[]      = class0
+-class[]      = class2
+style[]       = font-size:82%
+style[]       = font-weight:bold
+
+[text2]
+-control = text
+-label   = @shared-label
+-class   = @shared-class
+-style   = @shared-style
+
+[@shared-label]
+-text = "Text 1"
+class = redtext
+[@shared-class]
+a     = class0
+b     = class2
+[@shared-style]
+x     = font-size:82%
+y     = font-weight:bold
+
+
+```
+
+`-Controls`:
+- button      - `<button>[-label]</button>`
+- inputbutton - `<input type="button" value="[-label]"/>`
+- input       - `<input type="[type]"/>`
+- hidden      - `<input type="hidden"/>`
+- password    - `<input type="password"/>`
+- file        - `<input type="file"/>`
+- checkbox    - `<input type="checkbox"/>`
+- radio       - `<input type="radio"/>`
+- select      - `<select>[-options...]</select>`
