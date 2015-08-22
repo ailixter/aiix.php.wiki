@@ -1,4 +1,4 @@
-#Welcome to the aiix.php wiki!
+Welcome to the aiix.php wiki!
 
 ##AIIXData
 ```
