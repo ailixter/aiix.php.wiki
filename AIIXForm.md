@@ -50,5 +50,11 @@ $formEn = AIIXForm::choose('english');
 
 AIIXForm::choose(new MyForm())->set('my/value', $value);
 echo AIIXForm::control('my');
-
+```
+Switching
+```
+$currentForm = AIIXForm::choose();
+$englishForm = AIIXForm::choose('english');
+$form[3]     = AIIXForm::choose(3);
+$newForm     = AIIXForm::choose(new NewForm());
 ```
