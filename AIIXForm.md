@@ -1,7 +1,7 @@
 #AIIXForm
 
 Basic usage
-``
+```
 ---- controller.php ------------------------
 
 AIIXForm::create(AIIXData::ini('formdata.ini'));
@@ -19,4 +19,4 @@ class       = userdata
 AIIXForm::label('firstname');
 AIIXForm::control('firstname');
 
-``
+```
