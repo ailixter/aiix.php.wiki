@@ -14,8 +14,8 @@ class       = userdata
 
 ---- template.php --------------------------
 
-AIIXForm::label('firstname');
-AIIXForm::control('firstname');
+echo AIIXForm::label('firstname');
+echo AIIXForm::control('firstname');
 
 ```
 Creation
@@ -31,5 +31,24 @@ AIIXForm::create($formdata, new AIIXInput($_GET), '.fr', 'french');
 
 class MyForm extends AIIXForm {}
 AIIXForm::create($formdata, new AIIXInput($_GET), 'special', 3, 'MyForm');
+
+```
+Access
+```
+AIIXForm::create($formdata);
+AIIXForm::choose()->set('firstname/value', $username);
+
+AIIXForm::create($formdata)
+    ->set('firstname/value', $username)
+    ->set('password/value', '123456');
+
+$form = AIIXForm::create($formdata);
+$form->set(...);
+
+AIIXForm::create($formdata, $input, $mod, 'english');
+$formEn = AIIXForm::choose('english');
+
+AIIXForm::choose(new MyForm())->set('my/value', $value);
+echo AIIXForm::control('my');
 
 ```
