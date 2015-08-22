@@ -40,7 +40,8 @@ AIIXForm::choose()->set('firstname/value', $username);
 
 AIIXForm::create($formdata)
     ->set('firstname/value', $username)
-    ->set('password/value', '123456');
+    ->set('password/value', '123456')
+    ->set('sex/-options', array('male', 'female'));
 
 $form = AIIXForm::create($formdata);
 $form->set(...);
