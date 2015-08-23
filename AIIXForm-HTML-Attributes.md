@@ -1,7 +1,7 @@
 ```ini
 [elem]
 ```
-produces
+↓
 ```html
 <input type="text" id="elem" name="elem"/>
 ```
@@ -10,7 +10,7 @@ produces
 [Not valid html's ident]
 id = "count"
 ```
-produces
+↓
 ```html
 <input type="text" id="count" name="count"/>
 ```
@@ -19,7 +19,7 @@ produces
 [elem]
 name = "count"
 ```
-produces
+↓
 ```html
 <input type="text" id="elem" name="count"/>
 ```
