@@ -69,9 +69,29 @@ y     = font-weight:bold
 ### `-text`:
 
 ### `-options`:
+```ini
+[sex]
+-control = select
+-options = Male||Female
+
+[sex]
+-control = select
+-options[m] = Male
+-options[f] = Female
+
+[sex]
+-control = select
+-options = @sex
+
+[@sex]
+m[-label] = Male
+m[class]  = bluetext
+f[-label] = Female
+f[class]  = pinktext
+```
 
 ### `-dont-enumerate`:
 
 -------------------------------------------------------
 
-**[Options Explained](AIIXForm%20Options)**
+**[Form Options Explained](AIIXForm%20Options)**
