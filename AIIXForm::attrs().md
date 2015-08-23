@@ -59,9 +59,10 @@ value    = "Change me!"
 ; <textarea>Change me!</textarea>
 
 [preset]
--control = select
--options = One||Two
--value   = 1 ; selects Two
+-control      = select
+-options[One] = Apples
+-options[Two] = Oranges
+-value        = Two; selects Oranges
 
 ```
 ### `-default`:
