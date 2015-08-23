@@ -44,3 +44,5 @@ y     = font-weight:bold
 - checkbox    - `<input type="checkbox"/>`
 - radio       - `<input type="radio"/>`
 - select      - `<select>[-options...]</select>`
+
+**[Options Explained](AIIXForm%20Options)**
