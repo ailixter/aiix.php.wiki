@@ -191,7 +191,7 @@ echo "\nend";
 prints:
 ```
 controls:
-<input type="text" id="important" name="important"/>
+important attrs array(...)
 end
 ```
 
