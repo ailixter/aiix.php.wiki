@@ -128,6 +128,22 @@ f[class]  = pinktext
 ```
 
 ### `-dont-enumerate`:
+```ini
+[ignored]
+; notice no -control
+value = "Will be ignored!"
+[neglected]
+-control        = radio
+-dont-enumerate = yes
+```
+```php
+foreach (AIIXForm::controls as $control_id => $attrs) {
+    echo "$control_id: attrs ";
+    print_r($attrs);
+}
+// Outputs nothing
+```
+
 
 -------------------------------------------------------
 
