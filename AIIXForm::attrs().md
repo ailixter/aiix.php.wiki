@@ -94,10 +94,15 @@ options[regexp] = /^\d{4}-\d{2}-\d{2}$|^$/
 
 ### -message:
 
-### -suffix:
-
-### -path:
-
+### -suffix & -path:
+```ini
+[test2]
+-suffix = 'product/id'
+```
+    ↓
+```html
+<input id="test2_product_id" name="test2[product][id]" type="text"/>
+```
 ### -array:
 ```ini
 [single]
