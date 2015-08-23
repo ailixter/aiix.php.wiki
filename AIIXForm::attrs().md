@@ -84,8 +84,8 @@ options[min_range] = 1
 options[max_range] = 3
 
 [date]
--filter [FILTER_VALIDATE_REGEXP] = @date-regexp
-[@date-regexp]
+-filter [FILTER_VALIDATE_REGEXP] = @ansi-date
+[@ansi-date]
 options[regexp] = /^\d{4}-\d{2}-\d{2}$|^$/
 ```
 [more...](AIIXForm%Filtering)
