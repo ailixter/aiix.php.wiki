@@ -51,22 +51,27 @@ y     = font-weight:bold
 [preset]
 -control = text
 value    = "Change me!"
-; <input type="text" value="Change me!"/>
+; <input type="text" name="preset" value="Change me!"/>
 
 [preset]
 -control = textarea
 -value   = "Change me!"
-; <textarea>Change me!</textarea>
+; <textarea name="preset">Change me!</textarea>
 
 [preset]
 -control      = select
 -options[One] = Apples
 -options[Two] = Oranges
 -value        = Two; selects Oranges
-
 ```
 ### `-default`:
-
+```ini
+[amount]
+-control = text
+-default = 100
+; !isset($_REQUEST['amount']) : <input type="text" name="amount" value="100"/>
+; $_REQUEST['amount'] == 235  : <input type="text" name="amount" value="235"/>
+```
 ### `-filter`:
 
 ### `-validate`:
@@ -78,7 +83,22 @@ value    = "Change me!"
 ### `-path`:
 
 ### `-array`:
+```ini
+[single]
+-control = checkbox
+; <input type="checkbox" name="single"/>
 
+[multi]
+-control = checkbox
+-array   = yes
+; <input type="checkbox" name="multi[]"/>
+
+[multi]
+-control = select
+-array   = yes
+multiple = yes
+; <select name="multi[]">...</select>
+```
 ### `-label{-suffix}{mod}`:
 
 ### `-label-data`:
