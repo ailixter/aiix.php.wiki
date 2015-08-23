@@ -9,6 +9,11 @@ $value = $data->get('key1/key2', 'default');
 _to be continued_
 
 ## AIIXForm ##
+```ini
+[firstname]
+-label = "First Name"
+class  = userdata
+```
 ```php
 AIIXForm::create($formdata);
 
