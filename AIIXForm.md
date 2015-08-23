@@ -52,7 +52,7 @@ $formEn = AIIXForm::choose('english');
 AIIXForm::choose(new MyForm())->set('my/value', $value);
 echo AIIXForm::control('my');
 ```
-## Switching Forms
+## Choosing Forms
 ```php
 $currentForm = AIIXForm::choose();
 $englishForm = AIIXForm::choose('english');
@@ -60,4 +60,4 @@ $form[3]     = AIIXForm::choose(3);
 $newForm     = AIIXForm::choose(new NewForm());
 ```
 
-[more: attrs](AIIXForm%3A%3Aattrs%28%29)
+**[more: attrs](AIIXForm%3A%3Aattrs%28%29)**
