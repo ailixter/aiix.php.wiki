@@ -182,7 +182,7 @@ value = "Will be ignored!"
 ```
 ```php
 echo "controls:\n"
-foreach (AIIXForm::controls as $control_id => $attrs) {
+foreach (AIIXForm::controls() as $control_id => $attrs) {
     echo "$control_id: attrs ";
     print_r($attrs);
 }
