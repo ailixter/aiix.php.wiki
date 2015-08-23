@@ -33,8 +33,9 @@ y     = font-weight:bold
 
 
 ```
+## Control Options ##
 
-## `-control`: ##
+### `-control`: ###
 - button      - `<button>[-label]</button>`
 - inputbutton - `<input type="button" value="[-label]"/>`
 - input       - `<input type="[type]"/>`
@@ -45,6 +46,31 @@ y     = font-weight:bold
 - radio       - `<input type="radio"/>`
 - select      - `<select>[-options...]</select>`
 
+### `-value` / `value`:
+
+### `-default`:
+
+### `-filter`:
+
+### `-validate`:
+
+### `-message`:
+
+### `-suffix`:
+
+### `-path`:
+
+### `-array`:
+
+### `-label{-suffix}{mod}`:
+
+### `-label-data`:
+
+### `-text`:
+
+### `-options`:
+
+### `-dont-enumerate`:
 
 -------------------------------------------------------
 
