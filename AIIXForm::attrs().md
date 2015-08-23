@@ -73,6 +73,22 @@ value    = "Change me!"
 ; $_REQUEST['amount'] == 235  : <input type="text" name="amount" value="235"/>
 ```
 ### `-filter`:
+```ini
+[integer]
+-filter[FILTER_VALIDATE_INT] = null ; no filter options
+
+[1-to-3]
+-filter[FILTER_VALIDATE_INT] = @1-to-3 ; use filter options
+[@1-to-3]
+options[min_range] = 1
+options[max_range] = 3
+
+[date]
+-filter [FILTER_VALIDATE_REGEXP] = @date-regexp
+[@date-regexp]
+options[regexp] = /^\d{4}-\d{2}-\d{2}$|^$/
+```
+[more...](AIIXForm%Filtering)
 
 ### `-validate`:
 
