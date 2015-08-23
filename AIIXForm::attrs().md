@@ -1,5 +1,5 @@
 INI Example
-```
+```ini
 [firstname]
 -control = text
 -label   = "First Name"
