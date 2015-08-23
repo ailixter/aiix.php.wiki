@@ -35,7 +35,7 @@ y     = font-weight:bold
 ```
 ## Control Options ##
 
-### `-control`: ###
+### -control: ###
 - button      - `<button>[-label]</button>`
 - inputbutton - `<input type="button" value="[-label]"/>`
 - input       - `<input type="[type]"/>`
@@ -46,7 +46,7 @@ y     = font-weight:bold
 - radio       - `<input type="radio"/>`
 - select      - `<select>[-options...]</select>`
 
-### `-value` / `value`:
+### -value / `value`:
 ```ini
 [preset]
 -control = text
@@ -64,7 +64,7 @@ value    = "Change me!"
 -options[Two] = Oranges
 -value        = Two; selects Oranges
 ```
-### `-default`:
+### -default:
 ```ini
 [amount]
 -control = text
@@ -72,7 +72,7 @@ value    = "Change me!"
 ; !isset($_REQUEST['amount']) : <input type="text" name="amount" value="100"/>
 ; $_REQUEST['amount'] == 235  : <input type="text" name="amount" value="235"/>
 ```
-### `-filter`:
+### -filter:
 ```ini
 [integer]
 -filter[FILTER_VALIDATE_INT] = null ; no filter options
@@ -90,15 +90,15 @@ options[regexp] = /^\d{4}-\d{2}-\d{2}$|^$/
 ```
 [more...](AIIXForm%Filtering)
 
-### `-validate`:
+### -validate:
 
-### `-message`:
+### -message:
 
-### `-suffix`:
+### -suffix:
 
-### `-path`:
+### -path:
 
-### `-array`:
+### -array:
 ```ini
 [single]
 -control = checkbox
@@ -115,13 +115,13 @@ options[regexp] = /^\d{4}-\d{2}-\d{2}$|^$/
 multiple = yes
 ; <select name="multi[]">...</select>
 ```
-### `-label{-suffix}{mod}`:
+### -label{-suffix}{mod}:
 
-### `-label-data`:
+### -label-data:
 
-### `-text`:
+### -text:
 
-### `-options`:
+### -options:
 ```ini
 [sex]
 -control = select
@@ -143,8 +143,10 @@ f[-label] = Female
 f[class]  = pinktext
 ```
 
-### `-dont-enumerate`:
+### -dont-enumerate:
 ```ini
+[important]
+-control = text
 [ignored]
 ; notice no -control
 value = "Will be ignored!"
@@ -153,11 +155,16 @@ value = "Will be ignored!"
 -dont-enumerate = yes
 ```
 ```php
+echo "controls:\n"
 foreach (AIIXForm::controls as $control_id => $attrs) {
     echo "$control_id: attrs ";
     print_r($attrs);
 }
-// Outputs nothing
+echo "\nend";
+----->>>>>
+controls:
+<input type="text" id="important" name="important"/>
+end
 ```
 
 
