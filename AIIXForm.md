@@ -1,5 +1,5 @@
 Basic usage
-```
+```php
 ---- controller.php ------------------------
 
 AIIXForm::create(AIIXData::ini('formdata.ini'));
@@ -19,7 +19,7 @@ echo AIIXForm::control('firstname');
 
 ```
 Creation
-```
+```php
 AIIXForm::create($formdata);
 
 AIIXForm::create($formdata, new AIIXInput($_GET));
@@ -34,7 +34,7 @@ AIIXForm::create($formdata, new AIIXInput($_GET), 'special', 3, 'MyForm');
 
 ```
 Access
-```
+```php
 AIIXForm::create($formdata);
 AIIXForm::choose()->set('firstname/value', $username);
 
@@ -53,7 +53,7 @@ AIIXForm::choose(new MyForm())->set('my/value', $value);
 echo AIIXForm::control('my');
 ```
 Switching
-```
+```php
 $currentForm = AIIXForm::choose();
 $englishForm = AIIXForm::choose('english');
 $form[3]     = AIIXForm::choose(3);
