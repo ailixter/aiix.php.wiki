@@ -64,6 +64,7 @@ value    = "Change me!"
 -options[Two] = Oranges
 -value        = Two; selects Oranges
 ```
+
 ### -default:
 ```ini
 [amount]
@@ -72,6 +73,7 @@ value    = "Change me!"
 ; !isset($_REQUEST['amount']) : <input type="text" name="amount" value="100"/>
 ; $_REQUEST['amount'] == 235  : <input type="text" name="amount" value="235"/>
 ```
+
 ### -filter:
 ```ini
 [integer]
@@ -94,7 +96,7 @@ options[regexp] = /^\d{4}-\d{2}-\d{2}$|^$/
 
 ### -message:
 
-### -suffix & -path:
+### -suffix:
 ```ini
 [test2]
 -suffix = 'product/id'
@@ -103,6 +105,25 @@ options[regexp] = /^\d{4}-\d{2}-\d{2}$|^$/
 ```html
 <input id="test2_product_id" name="test2[product][id]" type="text"/>
 ```
+Notice the -path, you wouldn't want to set it:
+```php
+$attrs_with_path = AIIXForm::attrs('test2');
+```
+↓
+```
+$attrs_with_path: array (
+  '-suffix' => 'product/id',
+  'id' => 'test2',
+  'name' => 'test2',
+  '-path' => 'test2/product/id',
+);
+```
+but could use it in some case:
+```php
+$aiixform = AIIXForm::choose();
+$test2_product_id = $aiixform->input->get($aiixform->get('test2/-path'));
+```
+
 ### -array:
 ```ini
 [single]
