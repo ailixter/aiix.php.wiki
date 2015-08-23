@@ -46,7 +46,7 @@ y     = font-weight:bold
 - radio       - `<input type="radio"/>`
 - select      - `<select>[-options...]</select>`
 
-### -value / `value`:
+### -value/value:
 ```ini
 [preset]
 -control = text
