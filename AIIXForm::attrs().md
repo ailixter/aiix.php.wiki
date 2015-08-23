@@ -161,7 +161,9 @@ foreach (AIIXForm::controls as $control_id => $attrs) {
     print_r($attrs);
 }
 echo "\nend";
------>>>>>
+```
+prints:
+```
 controls:
 <input type="text" id="important" name="important"/>
 end
