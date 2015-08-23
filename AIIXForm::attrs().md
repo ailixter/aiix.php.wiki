@@ -51,10 +51,12 @@ y     = font-weight:bold
 [preset]
 -control = text
 value    = "Change me!"
+; <input type="text" value="Change me!"/>
 
 [preset]
 -control = textarea
 -value   = "Change me!"
+; <textarea>Change me!</textarea>
 
 ```
 ### `-default`:
