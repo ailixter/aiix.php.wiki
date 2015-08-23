@@ -171,5 +171,6 @@ end
 
 
 -------------------------------------------------------
+**[Regular HTML Attributes Explained](AIIXForm%20HTML%20Attributes)**
 
 **[Form Options Explained](AIIXForm%20Options)**
