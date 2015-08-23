@@ -47,7 +47,16 @@ y     = font-weight:bold
 - select      - `<select>[-options...]</select>`
 
 ### `-value` / `value`:
+```ini
+[preset]
+-control = text
+value    = "Change me!"
 
+[preset]
+-control = textarea
+-value   = "Change me!"
+
+```
 ### `-default`:
 
 ### `-filter`:
