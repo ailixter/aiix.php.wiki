@@ -1,4 +1,4 @@
-INI Example
+## INI Example ##
 ```ini
 [firstname]
 -control = text
@@ -34,7 +34,7 @@ y     = font-weight:bold
 
 ```
 
-`-Controls`:
+## `-control`: ##
 - button      - `<button>[-label]</button>`
 - inputbutton - `<input type="button" value="[-label]"/>`
 - input       - `<input type="[type]"/>`
