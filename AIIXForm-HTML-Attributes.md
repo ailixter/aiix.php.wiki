@@ -60,7 +60,7 @@ $attrs_with_suffix: array (
 );
 ```
 
-### value:
+## value ##
 ```ini
 [preset]
 -control = text
