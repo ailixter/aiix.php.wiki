@@ -59,3 +59,23 @@ $attrs_with_suffix: array (
   '-path' => 'test1/product/id',
 );
 ```
+
+### value:
+```ini
+[preset]
+-control = text
+value    = "Change me!"
+; <input type="text" name="preset" value="Change me!"/>
+
+[preset]
+-control = textarea
+value   = "Change me!"
+; <textarea name="preset">Change me!</textarea>
+
+[preset]
+-control      = select
+-options[One] = Apples
+-options[Two] = Oranges
+value        = Two; selects Oranges
+```
+
