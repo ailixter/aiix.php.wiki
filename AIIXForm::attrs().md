@@ -46,25 +46,6 @@ y     = font-weight:bold
 - radio       - `<input type="radio"/>`
 - select      - `<select>[-options...]</select>`
 
-### -value/value:
-```ini
-[preset]
--control = text
-value    = "Change me!"
-; <input type="text" name="preset" value="Change me!"/>
-
-[preset]
--control = textarea
--value   = "Change me!"
-; <textarea name="preset">Change me!</textarea>
-
-[preset]
--control      = select
--options[One] = Apples
--options[Two] = Oranges
--value        = Two; selects Oranges
-```
-
 ### -default:
 ```ini
 [amount]
