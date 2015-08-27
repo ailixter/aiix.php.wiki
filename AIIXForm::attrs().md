@@ -74,6 +74,15 @@ options[regexp] = /^\d{4}-\d{2}-\d{2}$|^$/
 [more...](AIIXForm%Filtering)
 
 ### -validate:
+```ini
+[field1]
+-validate = field1
+```
+```php
+class Controller extends AIIXForm {
+    function validate_field1
+}
+```
 
 ### -message:
 
