@@ -199,11 +199,7 @@ $test2_product_id = $aiixform->input->get($aiixform->get('test2/-path'));
 multiple = yes
 ; <select name="multi[]">...</select>
 ```
-### -label{-suffix}{mod}:
-
-### -label-data:
-
-### -text:
+### -label{-suffix}{mod}, -label-data & -text:
 
 ```ini
 [labeled1]
@@ -244,7 +240,7 @@ class  = test
 -label.ru = "Возраст"
 ```
 ```html
-; AIIXForm mod == '.ru'
+<!-- AIIXForm mod == '.ru' -->
 <label for="labeled5">Возраст</label>
 ```
 ```ini
