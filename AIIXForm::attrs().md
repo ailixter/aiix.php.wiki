@@ -56,6 +56,7 @@ y     = font-weight:bold
 ```
 
 ### -filter:
+
 ```ini
 [integer]
 -filter[FILTER_VALIDATE_INT] = null ; no filter options
@@ -74,19 +75,25 @@ options[regexp] = /^\d{4}-\d{2}-\d{2}$|^$/
 [more...](AIIXForm%Filtering)
 
 ### -validate:
-```ini
-[field1]
--validate = field1
-```
-```php
-class Controller extends AIIXForm {
-    function validate_field1
-}
-```
-
 ### -message:
 
+```php
+AIIXForm::validate("validate$i.0")
+    or print_r(AIIXForm::message("validate$i.0"));
+```
+-----------------------------------------------
+```ini
+[validate0.0]
+-validate = required
+```
+```
+  array (
+    'required' => '{-label} required ' ; {-label} method args
+  )
+```
+
 ### -suffix:
+
 ```ini
 [test2]
 -suffix = 'product/id'
