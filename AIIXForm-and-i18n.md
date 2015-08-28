@@ -31,3 +31,9 @@ echo AIIXForm::translate('xyz');
 АБВГ
 xyz
 ```
+```php
+AIIXForm::setTranslator(false);
+```
+```html
+<label for="labeled5">labeled5</label>
+```
