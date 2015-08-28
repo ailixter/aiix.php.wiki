@@ -205,6 +205,48 @@ multiple = yes
 
 ### -text:
 
+```ini
+[labeled1]
+-label = "Labeled Control"
+```
+```html
+<label for="labeled1">Labeled Control</label>
+```
+```ini
+[labeled2]
+-label = "Labeled Control"
+-label-data[class] = test
+-label-data[title] = "Just for fun"
+```
+```html
+<label class="test" title="Just for fun" for="labeled2">Labeled Control</label>
+```
+```ini
+[labeled3]
+-label[-text] = "Complex"
+-label[class] = test
+
+[labeled4]
+-label = @some-label
+
+[@some-label]
+-text  = "Complex"
+class  = test
+```
+```html
+<label class="test" for="labeled3">Complex</label>
+<label class="test" for="labeled4">Complex</label>
+```
+```ini
+```
+```html
+```
+```ini
+```
+```html
+```
+
+
 ### -options:
 ```ini
 [sex]
