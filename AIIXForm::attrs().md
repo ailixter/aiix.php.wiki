@@ -46,13 +46,69 @@ y     = font-weight:bold
 - radio       - `<input type="radio"/>`
 - select      - `<select>[-options...]</select>`
 
+### -label{-suffix}{mod}, -label-data & -text:
+
+```ini
+[labeled1]
+-label = "Labeled Control"
+```
+```html
+<label for="labeled1">Labeled Control</label>
+<input id="labeled1 type="text"/>
+```
+```ini
+[labeled2]
+-label = "Labeled Control"
+-label-data[class] = test
+-label-data[title] = "Just for fun"
+```
+```html
+<label class="test" title="Just for fun" for="labeled2">Labeled Control</label>
+```
+```ini
+[labeled3]
+-label[-text] = "Complex"
+-label[class] = test
+
+[labeled4]
+-label = @some-label
+
+[@some-label]
+-text  = "Complex"
+class  = test
+```
+```html
+<label class="test" for="labeled3">Complex</label>
+<label class="test" for="labeled4">Complex</label>
+```
+```ini
+[labeled5]
+-label.en = "Age"
+-label.ru = "Возраст"
+```
+```html
+<!-- AIIXForm mod == '.ru' -->
+<label for="labeled5">Возраст</label>
+```
+```ini
+; no labeled6
+```
+```html
+<label for="labeled6">labeled6</label>
+```
+
 ### -default:
 ```ini
 [amount]
 -control = text
 -default = 100
-; !isset($_REQUEST['amount']) : <input type="text" name="amount" value="100"/>
-; $_REQUEST['amount'] == 235  : <input type="text" name="amount" value="235"/>
+```
+```html
+<!-- if !isset($_REQUEST['amount']) --> 
+    <input type="text" name="amount" value="100"/>
+
+<!-- if $_REQUEST['amount'] == 235 --> 
+    <input type="text" name="amount" value="235"/>
 ```
 
 ### -filter:
@@ -167,7 +223,6 @@ Notice the -path, you wouldn't want to set it:
 ```php
 $attrs_with_path = AIIXForm::attrs('test2');
 ```
-↓
 ```
 $attrs_with_path: array (
   '-suffix' => 'product/id',
@@ -199,58 +254,6 @@ $test2_product_id = $aiixform->input->get($aiixform->get('test2/-path'));
 multiple = yes
 ; <select name="multi[]">...</select>
 ```
-### -label{-suffix}{mod}, -label-data & -text:
-
-```ini
-[labeled1]
--label = "Labeled Control"
-```
-```html
-<label for="labeled1">Labeled Control</label>
-<input id="labeled1 type="text"/>
-```
-```ini
-[labeled2]
--label = "Labeled Control"
--label-data[class] = test
--label-data[title] = "Just for fun"
-```
-```html
-<label class="test" title="Just for fun" for="labeled2">Labeled Control</label>
-```
-```ini
-[labeled3]
--label[-text] = "Complex"
--label[class] = test
-
-[labeled4]
--label = @some-label
-
-[@some-label]
--text  = "Complex"
-class  = test
-```
-```html
-<label class="test" for="labeled3">Complex</label>
-<label class="test" for="labeled4">Complex</label>
-```
-```ini
-[labeled5]
--label.en = "Age"
--label.ru = "Возраст"
-```
-```html
-<!-- AIIXForm mod == '.ru' -->
-<label for="labeled5">Возраст</label>
-```
-```ini
-; no labeled6
-```
-```html
-<label for="labeled6">labeled6</label>
-```
-
-
 ### -options:
 ```ini
 [sex]
