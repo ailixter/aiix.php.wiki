@@ -91,6 +91,121 @@ AIIXForm::validate("validate$i.0")
     'required' => '{-label} required ' ; {-label} method args
   )
 ```
+```ini
+[validate1.0]
+-validate           = required
+-message[required]  = "validate1.0 must be specified"
+```
+```
+  array (
+    'required' => 'validate1.0 must be specified'
+  )
+```
+
+```ini
+[validate2.0]
+-validate[required] = "This field" ; parameter
+-message[required]  = "%s must be specified"
+```
+```
+  array (
+    'required' => 'This field must be specified'
+  )
+```
+
+```php
+class Custom {
+    function validate_custom ($path, $filtered, $args) {
+        $valid_if_true = $filtered === $args;
+        AIIXForm::msgIfFalse($valid_if_true, $path, 123, 'custom key');
+    }
+}
+```
+```ini
+[validate3.0]
+-label              = "John"
+-validate[required] = null     ; no parameter
+-validate[custom]   = "param"  ; parameter
+-message[required]  = "{-label} %s must be specified"
+-message[custom key]= "It's not valid"
+[validate3.1]
+-label              = "Mary"
+-validate[required] = null     ; no parameter
+-validate[custom]   = "xyz"    ; parameter, see validate_custom() above
+-message[required]  = "Specify validate1.1"
+-message[custom key]= "{-label} still not valid (error %s)"
+```
+```
+'3.0' => 
+  array (
+    'required' => 'John  must be specified',
+    'custom key' => 'It\'s not valid',
+  ),
+'3.1' => 
+  array (
+    'custom key' => 'Mary still not valid (error 123)',
+  ),
+```
+
+```ini
+```
+```
+```
+
+```ini
+```
+```
+```
+
+```ini
+```
+```
+```
+
+```ini
+```
+```
+```
+
+```ini
+```
+```
+```
+
+```ini
+```
+```
+```
+
+```ini
+```
+```
+```
+
+```ini
+```
+```
+```
+
+```ini
+```
+```
+```
+
+```ini
+```
+```
+```
+
+```ini
+```
+```
+```
+
+```ini
+```
+```
+```
 
 ### -suffix:
 
