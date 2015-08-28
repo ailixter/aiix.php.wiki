@@ -4,7 +4,7 @@
 -control = text
 -label   = "First Name"
 class    = userdata
-style    = font-size:82%
+style    = font-size:150%
 
 [text1]
 -control = text
@@ -211,6 +211,7 @@ multiple = yes
 ```
 ```html
 <label for="labeled1">Labeled Control</label>
+<input id="labeled1 type="text"/>
 ```
 ```ini
 [labeled2]
@@ -238,12 +239,19 @@ class  = test
 <label class="test" for="labeled4">Complex</label>
 ```
 ```ini
+[labeled5]
+-label.en = "Age"
+-label.ru = "Возраст"
 ```
 ```html
+; AIIXForm mod == '.ru'
+<label for="labeled5">Возраст</label>
 ```
 ```ini
+; no labeled6
 ```
 ```html
+<label for="labeled6">labeled6</label>
 ```
 
 
