@@ -128,6 +128,7 @@ class Custom {
 -validate[custom]   = "param"  ; parameter
 -message[required]  = "{-label} %s must be specified"
 -message[custom key]= "It's not valid"
+
 [validate3.1]
 -label              = "Mary"
 -validate[required] = null     ; no parameter
@@ -139,12 +140,13 @@ class Custom {
 '3.0' => 
   array (
     'required' => 'John  must be specified',
-    'custom key' => 'It\'s not valid',
+    'custom key' => 'It\'s not valid'
   ),
+
 '3.1' => 
   array (
     'custom key' => 'Mary still not valid (error 123)',
-  ),
+  )
 ```
 
 ```ini
