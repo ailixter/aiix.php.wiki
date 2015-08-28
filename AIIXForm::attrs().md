@@ -119,6 +119,9 @@ class Custom {
         AIIXForm::msgIfFalse($valid_if_true, $path, 123, 'custom key');
     }
 }
+$controller = new Custom;
+AIIXForm::validate("validate$i.0", $controller)
+    or print_r(AIIXForm::message("validate$i.0"));
 ```
 ```ini
 [validate3.0]
