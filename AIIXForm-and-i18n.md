@@ -12,7 +12,7 @@ class Custom {
     }
 }
 
-AIIXForm::translator("Custom::translate");
+AIIXForm::setTranslator("Custom::translate");
 
 echo AIIXForm::label('labeled1');
 echo AIIXForm::label('labeled3');
