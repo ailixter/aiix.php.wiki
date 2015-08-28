@@ -18,8 +18,16 @@ echo AIIXForm::label('labeled1');
 echo AIIXForm::label('labeled3');
 echo AIIXForm::label('labeled5');
 ```
-
+```html
+<label for="labeled1">Элемент с меткой</label>
+<label class="test" for="labeled3">Сложный</label>
+<label for="labeled5">По-русски</label>
+```
 ```php
 echo AIIXForm::translate('abcd');
 echo AIIXForm::translate('xyz');
+```
+```
+АБВГ
+xyz
 ```
