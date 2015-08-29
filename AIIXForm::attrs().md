@@ -208,7 +208,7 @@ AIIXForm::validate("validate$i.0", $controller)
   )
 ```
 
-[more...](AIIXForm%Validation)
+[more...](AIIXForm-Validation)
 
 ### -suffix:
 
