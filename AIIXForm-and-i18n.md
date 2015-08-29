@@ -1,15 +1,17 @@
 ```php
 class Custom {
+
+    static function translate ($text) {
+        return isset(self::$dictionary[$text]) ?
+            self::$dictionary[$text] : $text;
+    }
+
     static $dictionary = array(
         "Labeled Control"   => "Элемент с меткой",
         "Complex"           => "Сложный",
         "labeled5"          => "По-русски",
         "abcd"              => "АБВГ"
     );
-    static function translate ($text) {
-        return isset(self::$dictionary[$text]) ?
-            self::$dictionary[$text] : $text;
-    }
 }
 
 AIIXForm::setTranslator("Custom::translate");
