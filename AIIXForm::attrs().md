@@ -216,7 +216,6 @@ AIIXForm::validate("validate$i.0", $controller)
 [test2]
 -suffix = 'product/id'
 ```
-↓
 ```html
 <input id="test2_product_id" name="test2[product][id]" type="text"/>
 ```
@@ -255,6 +254,8 @@ $test2_product_id = $aiixform->input->get($aiixform->get('test2/-path'));
 multiple = yes
 ; <select name="multi[]">...</select>
 ```
+see also [Control Arrays](AIIXForm-Control-Arrays)
+
 ### -options:
 ```ini
 [sex]
