@@ -10,16 +10,16 @@ style    = font-size:150%
 -control = text
 -label[-text] = "Text 1"
 -label[class] = redtext
--class[]      = class0
--class[]      = class2
+class[]       = class0
+class[]       = class2
 style[]       = font-size:82%
 style[]       = font-weight:bold
 
 [text2]
 -control = text
 -label   = @shared-label
--class   = @shared-class
--style   = @shared-style
+class    = @shared-class
+style    = @shared-style
 
 [@shared-label]
 -text = "Text 1"
