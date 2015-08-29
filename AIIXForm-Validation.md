@@ -2,8 +2,8 @@
 
 ```ini
 [length]
--validate[longer] = 5 ; min
--message[shorter] = "It is shorter %d"
+-validate[longer]  = 5 ; min
+-message[shorter]  = "It is shorter %d"
 
 [length]
 -validate[shorter] = 9 ; max
@@ -14,4 +14,8 @@
 [password2]
 -validate[thesame] = password1
 -message[is different from] = "Must be the same"
+
+[abc]
+-validate[not]     = "xyz"
+-validate[is]      = "Must not be %s"
 ```
