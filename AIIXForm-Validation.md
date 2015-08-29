@@ -7,6 +7,11 @@
 
 [length]
 -validate[shorter] = 9 ; max
--message[longer] = "It is longer %d"
+-message[longer]   = "It is longer %d"
 
+[password1]
+...
+[password2]
+-validate[thesame] = password1
+-message[is different from] = "Must be the same"
 ```
