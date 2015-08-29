@@ -36,15 +36,15 @@ y     = font-weight:bold
 ## Control Options ##
 
 ### -control: ###
-- button      - `<button>[-label]</button>`
-- inputbutton - `<input type="button" value="[-label]"/>`
-- input       - `<input type="[type]"/>`
+- button      - `<button>{{-label}}</button>`
+- inputbutton - `<input type="button" value="{{-label}}"/>`
+- input       - `<input type="{{type}}"/>`
 - hidden      - `<input type="hidden"/>`
 - password    - `<input type="password"/>`
 - file        - `<input type="file"/>`
 - checkbox    - `<input type="checkbox"/>`
 - radio       - `<input type="radio"/>`
-- select      - `<select>[-options...]</select>`
+- select      - `<select>{{-options...}}</select>`
 
 ### -label, -label-data & -text:
 
