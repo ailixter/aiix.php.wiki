@@ -36,8 +36,8 @@ y     = font-weight:bold
 ## Control Options ##
 
 ### -control: ###
-- button      - `<button type="{{-type}}">{{-label}}</button>`
-- inputbutton - `<input type="{{-type}}" value="{{-label}}"/>`
+- button      - `<button type="{{type}}">{{-label}}</button>`
+- inputbutton - `<input type="{{type}}" value="{{-label}}"/>`
 - input       - `<input type="{{type}}"/>`
 - hidden      - `<input type="hidden"/>`
 - password    - `<input type="password"/>`
