@@ -57,6 +57,7 @@ $val2_0: false; // ERROR
 [option2.1]
 -control = checkbox
 -filter[FILTER_VALIDATE_INT] = FILTER_REQUIRE_ARRAY
+```
 ```php
 $val2_1 = AIIXForm::filtered('option2.1');
 echo AIIXForm::control(array('option2.1', $object_id));
