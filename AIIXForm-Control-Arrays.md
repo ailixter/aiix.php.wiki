@@ -23,7 +23,6 @@ echo AIIXForm::label(array('option1', $object_id));
 ```ini
 [option1]
 -control = checkbox
--filter  = FILTER_VALIDATE_INT
 ```
 ```php
 $val1 = AIIXForm::filtered('option1');
@@ -40,7 +39,6 @@ $val1: 'on';
 ```ini
 [option2.0]
 -control = checkbox
--filter  = FILTER_VALIDATE_INT
 ```
 ```php
 $object_id = 123;
@@ -59,7 +57,7 @@ $val2_0: false; // ERROR
 ```ini
 [option2.1]
 -control = checkbox
--filter[FILTER_VALIDATE_INT] = FILTER_REQUIRE_ARRAY ; notice this 
+-filter[FILTER_DEFAULT] = FILTER_REQUIRE_ARRAY ; notice this 
 ```
 ```php
 $val2_1 = AIIXForm::filtered('option2.1');
@@ -68,7 +66,7 @@ echo AIIXForm::label(array('option2.1', $object_id));
 ```
 ```
 $val2_1: array (
-  123 => false, // CORRECT
+  123 => 'on', // CORRECT
 );
 ```
 ```html
