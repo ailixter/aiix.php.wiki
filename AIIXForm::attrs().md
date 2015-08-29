@@ -46,7 +46,7 @@ y     = font-weight:bold
 - radio       - `<input type="radio"/>`
 - select      - `<select>[-options...]</select>`
 
-### -label{-suffix}{mod}, -label-data & -text:
+### -label, -label-data & -text:
 
 ```ini
 [labeled1]
