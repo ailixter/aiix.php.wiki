@@ -17,3 +17,11 @@ echo AIIXForm::label(array('option1', $object_id));
 <input id="option1_123" name="option1[123]" type="checkbox"/>
 <label for="option1_123">option1</label>
 ```
+
+### Filtering ###
+
+```ini
+[item]
+-filter[FILTER_VALIDATE_INT] = FILTER_REQUIRE_ARRAY
+```
+```
