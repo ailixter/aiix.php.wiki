@@ -1,7 +1,7 @@
 ```php
 class Custom {
 
-    static function translate ($text) {
+    static function translate ($text, $context) {
         return isset(self::$dictionary[$text]) ?
             self::$dictionary[$text] : $text;
     }
