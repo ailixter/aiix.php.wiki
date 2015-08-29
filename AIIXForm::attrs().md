@@ -36,7 +36,7 @@ y     = font-weight:bold
 ## Control Options ##
 
 ### -control: ###
-- button      - `<button>{{-label}}</button>`
+- button      - `php:<button>{{-label}}</button>`
 - inputbutton - `<input type="button" value="{{-label}}"/>`
 - input       - `<input type="{{type}}"/>`
 - hidden      - `<input type="hidden"/>`
