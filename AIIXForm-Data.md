@@ -246,7 +246,7 @@ $test2_product_id = $aiixform->input->get($aiixform->get('test2/-path'));
 ```html
 <input type="checkbox" name="single"/>
 ```
-'''ini
+```ini
 [multi]
 -control = checkbox
 -array   = yes
