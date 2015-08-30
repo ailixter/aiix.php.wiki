@@ -1,6 +1,16 @@
 ```ini
 [fieldset]
 checks1     = a,b,c
+; the same
+checks2[]   = a
+checks2[]   = b
+checks2[]   = c
+
+[fieldset1]
+; and even this
+10 = a
+20 = b
+30 = c
 
 [a]
 value       = "a.value"
@@ -9,6 +19,7 @@ value       = "a.value"
 [c]
 value       = "post{c}"
 ; -testval  = "post{c}"
+
 
 ```
 ```php
