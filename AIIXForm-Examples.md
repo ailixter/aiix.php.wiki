@@ -10,7 +10,7 @@
 1         = name
 2         = comment
 
-[edit]
+[save]
 -control  = button
 -label    = Edit
 name      = operation
