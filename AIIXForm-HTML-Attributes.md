@@ -63,13 +63,19 @@ $attrs_with_suffix: array (
 [preset]
 -control = text
 value    = "Change me!"
-; <input type="text" name="preset" value="Change me!"/>
-
+```
+```html
+<input type="text" name="preset" value="Change me!"/>
+```
+```ini
 [preset]
 -control = textarea
 value   = "Change me!"
-; <textarea name="preset">Change me!</textarea>
-
+```
+```html
+<textarea name="preset">Change me!</textarea>
+```
+```ini
 [preset]
 -control      = select
 -options[One] = Apples
