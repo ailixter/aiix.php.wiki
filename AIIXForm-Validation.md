@@ -26,7 +26,7 @@
 class Custom {
     function validate_value1 ($path, $value1, $value2) {
         $value2 = AIIXForm::filtered($value2);
-        AIIXForm::msgIfFalse(!strlen($value2) || (float)$value1 <= (float)$value2, $path, null, '<');
+        AIIXForm::msgIfFalse(!strlen((float)$value1 <= (float)$value2, $path, null, '<');
     }
 }
 
