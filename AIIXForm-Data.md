@@ -30,9 +30,8 @@ b     = class2
 [@shared-style]
 x     = font-size:82%
 y     = font-weight:bold
-
-
 ```
+
 ## Control Options ##
 
 ### -control: ###
@@ -130,7 +129,8 @@ options[max_range] = 3
 [@ansi-date]
 options[regexp] = /^\d{4}-\d{2}-\d{2}$|^$/
 ```
-[more...](AIIXForm-Filtering)
+
+[**more...**](AIIXForm-Filtering)
 
 ### -validate & -message:
 
@@ -209,7 +209,7 @@ AIIXForm::validate("validate$i.0", $controller)
   )
 ```
 
-[more...](AIIXForm-Validation)
+[**more...**](AIIXForm-Validation)
 
 ### -suffix:
 
@@ -263,7 +263,7 @@ multiple = yes
 ```html
 <select name="multi[]">...</select>
 ```
-see also: [Control Arrays](AIIXForm-Control-Arrays)
+**see also: [Control Arrays]**(AIIXForm-Control-Arrays)
 
 ### -options:
 ```ini
