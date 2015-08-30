@@ -1,13 +1,15 @@
 ```ini
 [fieldset]
 checks1     = a,b,c
-; the same
+; the same  - AIIXForm::fieldsetIds('fieldset/checks2')
 checks2[]   = a
 checks2[]   = b
 checks2[]   = c
+; and this  - AIIXForm::fieldsetIds('fieldset/checks3')
+checks3     = @fieldset
 
-[fieldset1]
-; and even this
+[@fieldset1]
+; and even this itself - AIIXForm::fieldsetIds('@fieldset)
 10 = a
 20 = b
 30 = c
