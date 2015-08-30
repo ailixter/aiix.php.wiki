@@ -27,10 +27,10 @@ checks2[]   = a
 checks2[]   = b
 checks2[]   = c
 ; and this  - AIIXForm::fieldsetIds('fieldset/checks3')
-checks3     = @fieldset
+checks3     = @fieldset3
 
-[@fieldset1]
-; and even this itself - AIIXForm::fieldsetIds('@fieldset)
+[@fieldset3]
+; and even this itself - AIIXForm::fieldsetIds('@fieldset3)
 10 = a
 20 = b
 30 = c
