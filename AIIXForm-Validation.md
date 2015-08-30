@@ -19,3 +19,27 @@
 -validate[not]     = "xyz"
 -validate[is]      = "Must not be %s"
 ```
+
+## Custom Validators ##
+
+```php
+class Custom {
+    function validate_value1 ($path, $value1, $value2) {
+        $value2 = AIIXForm::filtered($value2);
+        AIIXForm::msgIfFalse(!strlen($value2) || (float)$value1 <= (float)$value2, $path, null, '<');
+    }
+}
+
+if (AIIXForm::validate('value')) {
+    // do something with value1 & value2
+}
+```
+```ini
+[value1]
+-control          = text
+-validate[value1] = value2
+-message[<]       = "Must be smaller"
+
+[value2]
+-control          = text
+```
