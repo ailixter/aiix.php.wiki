@@ -242,20 +242,28 @@ $test2_product_id = $aiixform->input->get($aiixform->get('test2/-path'));
 ```ini
 [single]
 -control = checkbox
-; <input type="checkbox" name="single"/>
-
+```
+```html
+<input type="checkbox" name="single"/>
+```
+'''ini
 [multi]
 -control = checkbox
 -array   = yes
-; <input type="checkbox" name="multi[]"/>
-
+```
+```html
+<input type="checkbox" name="multi[]"/>
+```
+```ini
 [multi]
 -control = select
 -array   = yes
 multiple = yes
-; <select name="multi[]">...</select>
 ```
-see also [Control Arrays](AIIXForm-Control-Arrays)
+```html
+<select name="multi[]">...</select>
+```
+see also: [Control Arrays](AIIXForm-Control-Arrays)
 
 ### -options:
 ```ini
