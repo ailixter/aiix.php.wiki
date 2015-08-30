@@ -2,7 +2,6 @@
 ```ini
 [elem]
 ```
-↓
 ```html
 <input type="text" id="elem" name="elem"/>
 ```
@@ -11,7 +10,6 @@
 [Not valid html's ident]
 id = "count"
 ```
-↓
 ```html
 <input type="text" id="count" name="count"/>
 ```
@@ -20,7 +18,6 @@ id = "count"
 [elem]
 name = "count"
 ```
-↓
 ```html
 <input type="text" id="elem" name="count"/>
 ```
@@ -61,6 +58,7 @@ $attrs_with_suffix: array (
 ```
 
 ## value ##
+
 ```ini
 [preset]
 -control = text
