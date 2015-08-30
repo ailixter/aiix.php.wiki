@@ -111,7 +111,7 @@ $controller->listObjects();
 <label for="name_456">name</label>
 <input id="name_456" name="name[456]" value="Mary" type="text"/>
 <label for="comment_456">comment</label>
-<textarea id="comment_456" name="comment[456]">had a lamb</textarea>
+<textarea id="comment_456" name="comment[456]">got a lamb</textarea>
 <input checked="checked" id="protected_456" name="protected[456]" type="checkbox"/>
 <button name="operation[456]" value="save" id="save_456">Edit</button>
 <button name="operation[456]" value="delete" id="delete_456">Delete</button>
