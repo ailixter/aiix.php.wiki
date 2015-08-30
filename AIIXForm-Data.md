@@ -266,7 +266,7 @@ multiple = yes
 ```html
 <select name="multi[]">...</select>
 ```
-**see also: [Control Arrays]**(AIIXForm-Control-Arrays)
+**see also:** [**Control Arrays**](AIIXForm-Control-Arrays)
 
 ### -options:
 ```ini
