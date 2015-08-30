@@ -21,6 +21,7 @@ foreach (AIIXForm::fieldsetIDs('fieldset/checks1') as $control_id) {
 <input value="post{c}" id="c" name="c" type="text"/>
 ```
 ```ini
+[fieldset]
 ; the same  - AIIXForm::fieldsetIds('fieldset/checks2')
 checks2[]   = a
 checks2[]   = b
