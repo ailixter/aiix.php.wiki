@@ -96,3 +96,24 @@ class Custom {
 $controller = new Custom;
 $controller->listObjects();
 ```
+
+```html
+<!-- 123 -->
+<label for="name_123">name</label>
+<input id="name_123" name="name[123]" value="John" type="text"/>
+<label for="comment_123">comment</label>
+<textarea id="comment_123" name="comment[123]"></textarea>
+<input id="protected_123" name="protected[123]" type="checkbox"/>
+<button name="operation[123]" value="save" id="save_123">Edit</button>
+<button name="operation[123]" value="delete" id="delete_123">Delete</button>
+<!-- /123 -->
+<!-- 456 -->
+<label for="name_456">name</label>
+<input id="name_456" name="name[456]" value="Mary" type="text"/>
+<label for="comment_456">comment</label>
+<textarea id="comment_456" name="comment[456]">had a lamb</textarea>
+<input checked="checked" id="protected_456" name="protected[456]" type="checkbox"/>
+<button name="operation[456]" value="save" id="save_456">Edit</button>
+<button name="operation[456]" value="delete" id="delete_456">Delete</button>
+<!-- /456 -->
+```
