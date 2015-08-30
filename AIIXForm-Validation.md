@@ -30,7 +30,7 @@ class Custom {
     }
 }
 
-if (AIIXForm::validate('value')) {
+if (AIIXForm::validate('value1')) {
     // do something with value1 & value2
 }
 ```
