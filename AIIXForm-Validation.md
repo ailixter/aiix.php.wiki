@@ -37,8 +37,8 @@ if (AIIXForm::validate('value1')) {
 ```ini
 [value1]
 -control          = text
--validate [value1] = value2
--message [<]       = "Must be smaller"
+-validate[value1] = value2
+-message[<]       = "Must be smaller"
 
 [value2]
 -control          = text
