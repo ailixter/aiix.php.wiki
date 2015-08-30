@@ -36,6 +36,7 @@ y     = font-weight:bold
 ## Control Options ##
 
 ### -control: ###
+
 - button      - `<button type="{{type}}">{{-label}}</button>`
 - inputbutton - `<input type="{{type}}" value="{{-label}}"/>`
 - input       - `<input type="{{type}}"/>`
@@ -129,7 +130,7 @@ options[max_range] = 3
 [@ansi-date]
 options[regexp] = /^\d{4}-\d{2}-\d{2}$|^$/
 ```
-[more...](AIIXForm%Filtering)
+[more...](AIIXForm-Filtering)
 
 ### -validate & -message:
 
