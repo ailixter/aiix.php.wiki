@@ -293,7 +293,7 @@ value = "Will be ignored!"
 ```php
 echo "controls:\n"
 foreach (AIIXForm::controls() as $control_id => $attrs) {
-    echo "$control_id: attrs ";
+    echo "\t$control_id: ";
     print_r($attrs);
 }
 echo "\nend";
@@ -301,7 +301,7 @@ echo "\nend";
 prints:
 ```
 controls:
-important attrs array(...)
+        important: array('id'=>important,...)
 end
 ```
 
