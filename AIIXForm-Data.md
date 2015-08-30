@@ -91,7 +91,9 @@ class  = test
 <!-- if AIIXForm mod == '.ru' -->
     <label for="labeled5">Возраст</label>
 ```
-**see also [AIIXForm and i18n]**(AIIXForm%20and%20i18n)
+
+**see also** [**AIIXForm and i18n**](AIIXForm%20and%20i18n)
+
 ```ini
 ; no labeled6
 ```
