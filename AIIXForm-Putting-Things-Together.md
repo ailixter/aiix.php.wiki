@@ -58,7 +58,8 @@ class Custom {
                 }
                 echo AIIXForm::control(array($control_id, $object['id']));
             }
-            // output checkbox, if it's for example optional
+            // output checkbox, if it's for example optional:
+            // notice, there is no [protected] in formdata above
             echo AIIXForm::checkbox(AIIXForm::attrs(array('protected', $object['id'])));
             // ouput operation buttons
             echo AIIXForm::control(array('save', $object['id']));
