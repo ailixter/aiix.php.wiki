@@ -1,5 +1,7 @@
 As of version 0.5.0 `aiix.php` could be installed with composer:
+
     $ php composer install ailixter/aiix
+
 It could also be autoloaded, but for the sake of speed it is recommended to just `require()` it. 
 
 ## \AIIX\Data ##
