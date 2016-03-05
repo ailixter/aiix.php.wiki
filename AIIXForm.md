@@ -2,7 +2,7 @@
 ```php
 ---- controller.php ------------------------
 
-AIIXForm::create(AIIXData::ini('formdata.ini'));
+\AIIX\Form::create(\AIIX\Data::ini('formdata.ini'));
 
 ---- formdata.ini --------------------------
 
@@ -14,50 +14,50 @@ class       = userdata
 
 ---- template.php --------------------------
 
-echo AIIXForm::label('firstname');
-echo AIIXForm::control('firstname');
+echo \AIIX\Form::label('firstname');
+echo \AIIX\Form::control('firstname');
 
 ```
 ## Creation
 ```php
-AIIXForm::create($formdata);
+\AIIX\Form::create($formdata);
 
-AIIXForm::create($formdata, new AIIXInput($_GET));
+\AIIX\Form::create($formdata, new \AIIX\Input($_GET));
 
-AIIXForm::create($formdata, new AIIXInput($_GET), '.en');
+\AIIX\Form::create($formdata, new \AIIX\Input($_GET), '.en');
 
-AIIXForm::create($formdata, new AIIXInput($_GET), '.en', 'english');
-AIIXForm::create($formdata, new AIIXInput($_GET), '.fr', 'french');
+\AIIX\Form::create($formdata, new \AIIX\Input($_GET), '.en', 'english');
+\AIIX\Form::create($formdata, new \AIIX\Input($_GET), '.fr', 'french');
 
-class MyForm extends AIIXForm {}
-AIIXForm::create($formdata, new AIIXInput($_GET), 'special', 3, 'MyForm');
+class MyForm extends \AIIX\Form {}
+\AIIX\Form::create($formdata, new \AIIX\Input($_GET), 'special', 3, 'MyForm');
 
 ```
 ## Access
 ```php
-AIIXForm::create($formdata);
-AIIXForm::choose()->set('firstname/value', $username);
+\AIIX\Form::create($formdata);
+\AIIX\Form::choose()->set('firstname/value', $username);
 
-AIIXForm::create($formdata)
+\AIIX\Form::create($formdata)
     ->set('firstname/value', $username)
     ->set('password/value', '123456')
     ->set('sex/-options', array('male', 'female'));
 
-$form = AIIXForm::create($formdata);
+$form = \AIIX\Form::create($formdata);
 $form->set(...);
 
-AIIXForm::create($formdata, $input, $mod, 'english');
-$formEn = AIIXForm::choose('english');
+\AIIX\Form::create($formdata, $input, $mod, 'english');
+$formEn = \AIIX\Form::choose('english');
 
-AIIXForm::choose(new MyForm())->set('my/value', $value);
-echo AIIXForm::control('my');
+\AIIX\Form::choose(new MyForm())->set('my/value', $value);
+echo \AIIX\Form::control('my');
 ```
 ## Choosing Forms
 ```php
-$currentForm = AIIXForm::choose();
-$englishForm = AIIXForm::choose('english');
-$form[3]     = AIIXForm::choose(3);
-$newForm     = AIIXForm::choose(new NewForm());
+$currentForm = \AIIX\Form::choose();
+$englishForm = \AIIX\Form::choose('english');
+$form[3]     = \AIIX\Form::choose(3);
+$newForm     = \AIIX\Form::choose(new NewForm());
 ```
 
 **more: [AIIXForm Data](AIIXForm-Data)**

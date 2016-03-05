@@ -11,8 +11,8 @@ value       = "post{c}"
 ; -testval  = "post{c}"
 ```
 ```php
-foreach (AIIXForm::fieldsetIDs('fieldset/checks1') as $control_id) {
-    echo AIIXForm::control($control_id);
+foreach (\AIIX\Form::fieldsetIDs('fieldset/checks1') as $control_id) {
+    echo \AIIX\Form::control($control_id);
 }
 ```
 ```
@@ -22,15 +22,15 @@ foreach (AIIXForm::fieldsetIDs('fieldset/checks1') as $control_id) {
 ```
 ```ini
 [fieldset]
-; the same  - AIIXForm::fieldsetIds('fieldset/checks2')
+; the same  - \AIIX\Form::fieldsetIds('fieldset/checks2')
 checks2[]   = a
 checks2[]   = b
 checks2[]   = c
-; and this  - AIIXForm::fieldsetIds('fieldset/checks3')
+; and this  - \AIIX\Form::fieldsetIds('fieldset/checks3')
 checks3     = @fieldset3
 
 [@fieldset3]
-; and even this itself - AIIXForm::fieldsetIds('@fieldset3)
+; and even this itself - \AIIX\Form::fieldsetIds('@fieldset3)
 10 = a
 20 = b
 30 = c

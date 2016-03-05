@@ -25,12 +25,12 @@
 ```php
 class Custom {
     function validate_value1 ($path, $value1, $value2) {
-        $value2 = AIIXForm::filtered($value2);
-        AIIXForm::msgIfFalse(!strlen((float)$value1 <= (float)$value2, $path, null, '<');
+        $value2 = \AIIX\Form::filtered($value2);
+        \AIIX\Form::msgIfFalse(!strlen((float)$value1 <= (float)$value2, $path, null, '<');
     }
 }
 
-if (AIIXForm::validate('value1')) {
+if (\AIIX\Form::validate('value1')) {
     // do something with value1 & value2
 }
 ```

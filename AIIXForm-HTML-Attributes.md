@@ -30,12 +30,12 @@ name = "count"
 ```
 ```php
 // get salar input
-$attrs = AIIXForm::attrs('test1');
-echo AIIXForm::input($attrs);
+$attrs = \AIIX\Form::attrs('test1');
+echo \AIIX\Form::input($attrs);
 
 // get array input
-$attrs_with_suffix = AIIXForm::attrs(array('test1', 'product', 'id'));
-echo AIIXForm::input($attrs_with_suffix);
+$attrs_with_suffix = \AIIX\Form::attrs(array('test1', 'product', 'id'));
+echo \AIIX\Form::input($attrs_with_suffix);
 ```
 ```html
 <input id="test1" name="test1"/>

@@ -138,8 +138,8 @@ options[regexp] = /^\d{4}-\d{2}-\d{2}$|^$/
 ### -validate & -message:
 
 ```php
-AIIXForm::validate("validate$i.0")
-    or print_r(AIIXForm::message("validate$i.0"));
+\AIIX\Form::validate("validate$i.0")
+    or print_r(\AIIX\Form::message("validate$i.0"));
 ```
 -----------------------------------------------
 ```ini
@@ -177,12 +177,12 @@ AIIXForm::validate("validate$i.0")
 class Custom {
     function validate_custom ($path, $filtered, $args) {
         $valid_if_true = $filtered === $args;
-        AIIXForm::msgIfFalse($valid_if_true, $path, 123, 'custom key');
+        \AIIX\Form::msgIfFalse($valid_if_true, $path, 123, 'custom key');
     }
 }
 $controller = new Custom;
-AIIXForm::validate("validate$i.0", $controller)
-    or print_r(AIIXForm::message("validate$i.0"));
+\AIIX\Form::validate("validate$i.0", $controller)
+    or print_r(\AIIX\Form::message("validate$i.0"));
 ```
 ```ini
 [validate3.0]
@@ -225,7 +225,7 @@ AIIXForm::validate("validate$i.0", $controller)
 ```
 Notice the -path, you wouldn't want to set it:
 ```php
-$attrs_with_path = AIIXForm::attrs('test2');
+$attrs_with_path = \AIIX\Form::attrs('test2');
 ```
 ```
 $attrs_with_path: array (
@@ -237,7 +237,7 @@ $attrs_with_path: array (
 ```
 but could use it in some case:
 ```php
-$aiixform = AIIXForm::choose();
+$aiixform = \AIIX\Form::choose();
 $test2_product_id = $aiixform->input->get($aiixform->get('test2/-path'));
 ```
 
@@ -303,7 +303,7 @@ value = "Will be ignored!"
 ```
 ```php
 echo "controls:\n"
-foreach (AIIXForm::controls() as $control_id => $attrs) {
+foreach (\AIIX\Form::controls() as $control_id => $attrs) {
     echo "\t$control_id: ";
     print_r($attrs);
 }

@@ -14,11 +14,11 @@ class Custom {
     );
 }
 
-AIIXForm::setTranslator("Custom::translate");
+\AIIX\Form::setTranslator("Custom::translate");
 
-echo AIIXForm::label('labeled1');
-echo AIIXForm::label('labeled3');
-echo AIIXForm::label('labeled5');
+echo \AIIX\Form::label('labeled1');
+echo \AIIX\Form::label('labeled3');
+echo \AIIX\Form::label('labeled5');
 ```
 ```html
 <label for="labeled1">Элемент с меткой</label>
@@ -26,15 +26,15 @@ echo AIIXForm::label('labeled5');
 <label for="labeled5">По-русски</label>
 ```
 ```php
-echo AIIXForm::translate('abcd');
-echo AIIXForm::translate('xyz');
+echo \AIIX\Form::translate('abcd');
+echo \AIIX\Form::translate('xyz');
 ```
 ```
 АБВГ
 xyz
 ```
 ```php
-AIIXForm::setTranslator(false);
+\AIIX\Form::setTranslator(false);
 ```
 ```html
 <label for="labeled5">labeled5</label>

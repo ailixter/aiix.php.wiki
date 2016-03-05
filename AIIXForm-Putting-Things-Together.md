@@ -28,8 +28,8 @@ name      = operation
 class Custom {
 
     function listObjects () {
-        if (AIIXForm::submitted()) {
-            $operation = AIIXForm::filtered('operation');
+        if (\AIIX\Form::submitted()) {
+            $operation = \AIIX\Form::filtered('operation');
             list($object_id, $method) = each($operation);
             if (method_exists($this, $method)) {
                 $this->{$method}($object_id);
@@ -44,34 +44,34 @@ class Custom {
             /* there are several dufferent ways to put data into
              * the form elements, but you could use the way below:
              */
-            AIIXForm::choose()
+            \AIIX\Form::choose()
                 ->set('name/value',        $object['name'])
                 ->set('comment/value',     $object['comment'])
                 ->set('protected/checked', $object['protected'] ? 'checked' : null);
 
             echo "<!-- $object[id] -->\n";
             // output name & comment
-            foreach (AIIXForm::fieldsetIDs('fieldset1') as $control_id) {
-                echo AIIXForm::label(array($control_id, $object['id']));
-                foreach (AIIXForm::message($control_id) as $message) {
+            foreach (\AIIX\Form::fieldsetIDs('fieldset1') as $control_id) {
+                echo \AIIX\Form::label(array($control_id, $object['id']));
+                foreach (\AIIX\Form::message($control_id) as $message) {
                     echo "<p class=error>$message</p>";
                 }
-                echo AIIXForm::control(array($control_id, $object['id']));
+                echo \AIIX\Form::control(array($control_id, $object['id']));
             }
             // output checkbox, if it's for example optional:
             // notice, there is no [protected] in formdata above
-            echo AIIXForm::checkbox(AIIXForm::attrs(array('protected', $object['id'])));
+            echo \AIIX\Form::checkbox(\AIIX\Form::attrs(array('protected', $object['id'])));
             // ouput operation buttons
-            echo AIIXForm::control(array('save', $object['id']));
-            echo AIIXForm::control(array('delete', $object['id']));
+            echo \AIIX\Form::control(array('save', $object['id']));
+            echo \AIIX\Form::control(array('delete', $object['id']));
             echo "<!-- /$object[id] -->\n";
         }
     }
 
     private function save ($object_id) {
-        if (AIIXForm::validateAll(AIIXForm::fieldsetIDs('fieldset1'))) {
-            AIIXForm::filtered("protected/$object_id"); // just to put it to filtered values
-            $all_safe_data = AIIXForm::filtered();
+        if (\AIIX\Form::validateAll(\AIIX\Form::fieldsetIDs('fieldset1'))) {
+            \AIIX\Form::filtered("protected/$object_id"); // just to put it to filtered values
+            $all_safe_data = \AIIX\Form::filtered();
             // use it somehow
         }
     }

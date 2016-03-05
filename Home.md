@@ -1,25 +1,25 @@
 Welcome to the aiix.php wiki!
 
-## AIIXData ##
+## \AIIX\Data ##
 ```php
-$data = new AIIXdata($array);
+$data = new \AIIX\data($array);
 $data->set('key1/key2', 'value1')->set('key3', 'value2');
 $value = $data->get('key1/key2', 'default');
 ```
 _to be continued_
 
-## AIIXForm ##
+## \AIIX\Form ##
 ```ini
 [firstname]
 -label = "First Name"
 class  = userdata
 ```
 ```php
-AIIXForm::create($formdata);
+\AIIX\Form::create($formdata);
 
 ----------------------------
 
-echo AIIXForm::label('firstname');
-echo AIIXForm::control('firstname');
+echo \AIIX\Form::label('firstname');
+echo \AIIX\Form::control('firstname');
 ```
 **[more...](AIIXForm)**
